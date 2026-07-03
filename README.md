@@ -39,8 +39,12 @@
 <div>
 
  ---
- 
-| Amber And Waseem General Trading LLC| (21/02/2018 - till date) |
+
+| Navcon Advanced Systems| (01/01/2025 - till date) |
+|:---------:|:----------------------------------:|
+| Senior Embedded Engineer | Embedded Product Development |
+
+| Amber And Waseem General Trading LLC| (21/02/2018 - 01/01/2024) |
 |:---------:|:----------------------------------:|
 | Assistant Engineer | Embedded Product Development |
 
