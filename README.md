@@ -26,7 +26,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **Senior Embedded Engineer** from India with **18+ years** of hands-on experience designing, developing, and deploying embedded systems and real-time control solutions.
+I'm a **Senior Embedded Engineer** from India with **15+ years** of hands-on experience designing, developing, and deploying embedded systems and real-time control solutions.
 
 - 🔭 **Current Focus:** Embedded product development, firmware architecture, and EV control systems
 - 💡 **Expertise:** Real-time systems, microcontroller programming, CAN communication, motor control, and safety-critical applications
